@@ -33,7 +33,7 @@ class CheckoutPaymentVatTest extends TestCase
     {
         $this->get('/impressum')
             ->assertOk()
-            ->assertSee('F & B Forst und Brennholz GmbH', false)
+            ->assertSee('SAFIR FOREST TRANS SRL', false)
             ->assertSee('HRB 40744', false)
             ->assertSee('Dekan-Schnitter-Straße 4', false)
             ->assertSee('Hohenfels', false)

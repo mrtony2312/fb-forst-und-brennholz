@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Bestellung')
-@section('meta_description', 'Bestellung abschließen bei F & B Forst und Brennholz GmbH – sichere Bestellung, Lieferung Deutschland, Preise inkl. MwSt.')
+@section('meta_description', 'Bestellung abschließen bei SAFIR FOREST TRANS SRL – sichere Bestellung, Lieferung Deutschland, Preise inkl. MwSt.')
 
 @section('content')
     @php

@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Allgemeine Geschäftsbedingungen')
-@section('meta_description', 'AGB der F & B Forst und Brennholz GmbH: Preise inkl. MwSt, Lieferung DE, Zahlung, Widerruf und Haftung.')
+@section('meta_description', 'AGB der SAFIR FOREST TRANS SRL: Preise inkl. MwSt, Lieferung DE, Zahlung, Widerruf und Haftung.')
 
 @section('content')
     @php

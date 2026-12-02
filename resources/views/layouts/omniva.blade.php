@@ -10,24 +10,24 @@
     <title>@yield('title', config('app.name')) — Brennholz, Pellets &amp; Scheite nach Deutschland</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="F & B Forst und Brennholz GmbH – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
+        content="SAFIR FOREST TRANS SRL – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     <!-- Open Graph -->
     <meta property="og:title" content="@yield('title', config('app.name')) — Brennholz, Pellets &amp; Scheite nach Deutschland">
     <meta property="og:description"
-        content="F & B Forst und Brennholz GmbH – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
-    <meta property="og:image" content="{{ asset('assets/images/logo/logo.png') }}">
+        content="SAFIR FOREST TRANS SRL – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
+    <meta property="og:image" content="{{ asset('assets/images/logo/logo-header.png') }}">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="F & B Forst und Brennholz GmbH">
+    <meta property="og:site_name" content="SAFIR FOREST TRANS SRL">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('title', config('app.name')) — Brennholz, Pellets &amp; Scheite nach Deutschland">
     <meta name="twitter:description"
-        content="F & B Forst und Brennholz GmbH – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
-    <meta name="twitter:image" content="{{ asset('assets/images/logo/logo.png') }}">
+        content="SAFIR FOREST TRANS SRL – Brennholz, Holzpellets und Holzbriketts. Kostenlose Lieferung in Deutschland in 2 bis 5 Werktagen.">
+    <meta name="twitter:image" content="{{ asset('assets/images/logo/logo-header.png') }}">
 
     <!-- font -->
     <link rel="stylesheet" href="/assets/fonts/fonts.css">
@@ -60,9 +60,9 @@
                     '@id' => url('/').'#organization',
                     'name' => $co['legal_name'],
                     'legalName' => $co['legal_name'],
-                    'alternateName' => $co['brand_name'] ?? 'F & B Forst und Brennholz',
+                    'alternateName' => $co['brand_name'] ?? 'Safir Forest',
                     'url' => $co['website'] ?? url('/'),
-                    'logo' => asset('assets/images/logo/logo-header.png'),
+                    'logo' => asset('assets/images/logo/logo-header.png').'?v=6',
                     'email' => $co['email'],
                     'telephone' => $co['telephone_display'] ?? $co['phone'] ?? '+49 1525 5641834',
                     'vatID' => $co['vat_id'] ?? null,
@@ -150,7 +150,7 @@
                 ],
                 [
                     '@type' => 'WebSite',
-                    'name' => $co['brand_name'] ?? 'F & B Forst und Brennholz',
+                    'name' => $co['brand_name'] ?? 'Safir Forest',
                     'url' => url('/'),
                     'publisher' => ['@id' => url('/').'#organization'],
                     'potentialAction' => [
@@ -197,24 +197,69 @@
         .boire-cart-actions .tf-btn { width: 100%; justify-content: center; }
         .boire-cart-empty { text-align: center; padding: 48px 24px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
 
-        /* ===== Kopfzeile / Logo ===== */
-        .tf-header .header-inner { min-height: 104px; }
-        .tf-header .header-center .logo-site { display: inline-flex; align-items: center; }
+        /* ===== Kopfzeile / Logo (Safir Forest, centre) ===== */
+        .tf-header {
+            background: #fff;
+            border-bottom: 1px solid rgba(27, 48, 34, 0.08);
+        }
+        .tf-header .header-inner {
+            min-height: 132px;
+            padding-top: 12px;
+            padding-bottom: 12px;
+        }
+        .tf-header .header-inner_wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .tf-header .header-center {
+            flex: 0 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto;
+        }
+        .tf-header .header-center h1 {
+            margin: 0;
+            line-height: 0;
+        }
+        .tf-header .header-center .logo-site,
+        .tf-footer .logo-site {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            max-width: none !important;
+            aspect-ratio: auto !important;
+            background: transparent;
+        }
         .tf-header .logo-site img,
         .tf-footer .logo-site img {
+            display: block;
             width: auto;
-            height: 78px;
-            max-width: 360px;
+            height: 118px;
+            max-width: min(280px, 42vw);
             object-fit: contain;
+            object-position: center;
             background: transparent;
             border-radius: 0;
             padding: 0;
             box-shadow: none;
             filter: none;
+            mix-blend-mode: multiply;
         }
-        @media (max-width: 767px) {
-            .tf-header .header-inner { min-height: 88px; }
-            .tf-header .logo-site img { height: 58px; max-width: 250px; }
+        .tf-footer .logo-site img {
+            height: 100px;
+            max-width: 240px;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 991px) {
+            .tf-header .header-inner { min-height: 112px; }
+            .tf-header .logo-site img { height: 96px; max-width: min(220px, 48vw); }
+        }
+        @media (max-width: 575px) {
+            .tf-header .header-inner { min-height: 96px; padding-top: 8px; padding-bottom: 8px; }
+            .tf-header .logo-site img { height: 78px; max-width: min(190px, 56vw); }
         }
 
         /* ===== Zahlungsarten (Fußzeile) ===== */
@@ -271,7 +316,7 @@
                                     <!-- slide 2 -->
                                     <div class="swiper-slide">
                                         <div class="text-adver text-white text-caption">
-                                            F &amp; B Forst und Brennholz GmbH · Hohenfels · HRB 40744
+                                            SAFIR FOREST TRANS SRL · Hohenfels · HRB 40744
                                             <span class="br-line bg-white"></span>
                                             <a href="{{ route('pages.impressum') }}" class="fw-semibold link-underline">
                                                 Impressum
@@ -362,8 +407,15 @@
                         </div>
                         <div class="header-center">
                             <h1>
-                                <a href="/" class="logo-site">
-                                    <img width="320" height="160" src="/assets/images/logo/logo-header.png?v=4" alt="F & B Forst und Brennholz GmbH">
+                                <a href="{{ route('home') }}" class="logo-site" aria-label="Safir Forest Trans SRL – Startseite">
+                                    <img
+                                        width="720"
+                                        height="477"
+                                        src="/assets/images/logo/logo-header.png?v=6"
+                                        alt="Safir Forest Trans SRL"
+                                        decoding="async"
+                                        fetchpriority="high"
+                                    >
                                 </a>
                             </h1>
                         </div>
@@ -415,12 +467,18 @@
                 <div class="container">
                     <div class="footer-inner_wrap">
                         <div class="ft-infor">
-                            <a href="/" class="logo-site">
-                                <img loading="lazy" width="320" height="160" src="/assets/images/logo/logo-header.png?v=4"
-                                    alt="{{ $co['legal_name'] ?? 'F & B Forst und Brennholz GmbH' }}">
+                            <a href="{{ route('home') }}" class="logo-site" aria-label="Safir Forest Trans SRL – Startseite">
+                                <img
+                                    loading="lazy"
+                                    width="720"
+                                    height="477"
+                                    src="/assets/images/logo/logo-header.png?v=6"
+                                    alt="Safir Forest Trans SRL"
+                                    decoding="async"
+                                >
                             </a>
                             <p class="text-caption fw-semibold mb-2">
-                                {{ $co['legal_name'] ?? 'F & B Forst und Brennholz GmbH' }}
+                                {{ $co['legal_name'] ?? 'SAFIR FOREST TRANS SRL' }}
                             </p>
                             <ul class="list-infor-contact tf-list vertical gap-15">
                                 <li class="infor-contact_item">
@@ -595,7 +653,7 @@
                     <div class="footer-bottom_wrap">
                         <span class="br-line fake-class top-0"></span>
                         <div class="text-nocopy text-caption cl-text-main">
-                            © {{ date('Y') }} {{ $co['legal_name'] ?? 'F & B Forst und Brennholz GmbH' }} ·
+                            © {{ date('Y') }} {{ $co['legal_name'] ?? 'SAFIR FOREST TRANS SRL' }} ·
                             {{ $co['register_court'] ?? 'Amtsgericht Nürnberg' }} {{ $co['hr_number'] ?? 'HRB 40744' }} ·
                             {{ $co['address_line'] ?? 'Dekan-Schnitter-Straße 4, 92366 Hohenfels, Deutschland' }}
                         </div>

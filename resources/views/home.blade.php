@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Brennholz, Holzpellets & Kaminholz')
-@section('meta_description', 'F & B Forst und Brennholz GmbH: Brennholz, Pellets und Briketts – Preise inkl. MwSt, kostenlose Lieferung nach Deutschland, transparentes Impressum und Kundenservice.')
+@section('meta_description', 'SAFIR FOREST TRANS SRL: Brennholz, Pellets und Briketts – Preise inkl. MwSt, kostenlose Lieferung nach Deutschland, transparentes Impressum und Kundenservice.')
 
 @push('styles')
 <style>

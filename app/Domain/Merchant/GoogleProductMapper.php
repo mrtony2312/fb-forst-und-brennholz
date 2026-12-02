@@ -55,7 +55,7 @@ class GoogleProductMapper
             title: TitleBuilder::build((string) $product->name, $brand),
             description: DescriptionSanitizer::plain(
                 $product->description ?: $product->short_description,
-                trim($brand.' '.(string) $product->name.' – Brennholz und Holzpellets von F & B Forst und Brennholz GmbH, Lieferung nach Deutschland.')
+                trim($brand.' '.(string) $product->name.' – Brennholz und Holzpellets von SAFIR FOREST TRANS SRL, Lieferung nach Deutschland.')
             ),
             link: gmc_absolute_url(route('product.show', $product->slug)),
             imageLink: gmc_absolute_url($primary->url),
@@ -162,9 +162,9 @@ class GoogleProductMapper
             }
         }
 
-        $fallback = trim((string) config('feed.brand', config('merchant.default_brand', 'F & B Forst und Brennholz')));
+        $fallback = trim((string) config('feed.brand', config('merchant.default_brand', 'Safir Forest')));
 
-        return $fallback !== '' ? $fallback : 'F & B Forst und Brennholz';
+        return $fallback !== '' ? $fallback : 'Safir Forest';
     }
 
     private function googleCategory(Product $product): string

@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Datenschutzerklärung')
-@section('meta_description', 'Datenschutzerklärung der F & B Forst und Brennholz GmbH: Erhebung, Nutzung und Schutz Ihrer Daten.')
+@section('meta_description', 'Datenschutzerklärung der SAFIR FOREST TRANS SRL: Erhebung, Nutzung und Schutz Ihrer Daten.')
 
 @section('content')
     @php $nap = company_nap(); @endphp

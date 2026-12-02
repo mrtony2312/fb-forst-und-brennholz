@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Über uns')
-@section('meta_description', 'F & B Forst und Brennholz GmbH in Hohenfels: Brennholz, Pellets und Briketts – transparent, mit kostenloser Lieferung in Deutschland.')
+@section('meta_description', 'SAFIR FOREST TRANS SRL in Hohenfels: Brennholz, Pellets und Briketts – transparent, mit kostenloser Lieferung in Deutschland.')
 
 @php
     $img = fn ($n, $fallback = 'assets/images/item/item-bg.jpg') =>
@@ -10,7 +10,7 @@
 @endphp
 
 @section('content')
-    @include('partials.page-title', ['pageTitle' => 'Über F & B Forst und Brennholz', 'titleImageSlug' => 'about-1'])
+    @include('partials.page-title', ['pageTitle' => 'Über Safir Forest', 'titleImageSlug' => 'about-1'])
     <section class="flat-spacing-9">
         <div class="container">
             <div class="row align-items-center g-4 mb-5">
@@ -26,15 +26,14 @@
                         über unseren Online-Shop.
                     </p>
                     <p>
-                        Wir sind eine eingetragene deutsche GmbH
-                        ({{ $nap['register_court'] ?? 'Amtsgericht Nürnberg' }},
-                        {{ $nap['hr_number'] ?? 'HRB 40744' }}).
+                        Anbieter: <strong>{{ $nap['legal_name'] }}</strong>
+                        ({{ $nap['legal_form'] ?? 'SRL' }}).
                         @php $directors = $nap['managing_directors'] ?? []; @endphp
                         @if ($directors !== [])
-                            Geschäftsführer:
+                            Vertretungsberechtigt:
                             {{ collect($directors)->pluck('name')->filter()->join(', ') }}.
                         @elseif (! empty($nap['managing_director']))
-                            Geschäftsführer: {{ $nap['managing_director'] }}.
+                            Vertretungsberechtigt: {{ $nap['managing_director'] }}.
                         @endif
                     </p>
                     <p>

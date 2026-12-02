@@ -46,13 +46,13 @@ class CrawlAuditCommand extends Command
             $findings['critical'][] = "MERCHANT_CURRENCY=\"{$currency}\" must be {$expectedCurrency} (aligned with the storefront).";
         }
         if (stripos($legal, 'Casacuberta') !== false || stripos($appName, 'Casacuberta') !== false) {
-            $findings['critical'][] = 'Spanish Casacuberta branding detected — must use F & B Forst und Brennholz GmbH.';
+            $findings['critical'][] = 'Spanish Casacuberta branding detected — must use SAFIR FOREST TRANS SRL.';
         }
         if (stripos($appName, 'Naturalenha') !== false || stripos($appName, 'Lenha') !== false) {
-            $findings['critical'][] = 'Portuguese / legacy brand detected in APP_NAME — must use F & B Forst und Brennholz.';
+            $findings['critical'][] = 'Portuguese / legacy brand detected in APP_NAME — must use Safir Forest.';
         }
-        if ($legal !== '' && stripos($legal, 'F & B Forst und Brennholz') === false) {
-            $findings['high'][] = "merchant.nap.legal_name=\"{$legal}\" should be F & B Forst und Brennholz GmbH.";
+        if ($legal !== '' && stripos($legal, 'Safir Forest') === false) {
+            $findings['high'][] = "merchant.nap.legal_name=\"{$legal}\" should be SAFIR FOREST TRANS SRL.";
         }
         if ((string) config('merchant.shipping.country') !== 'DE') {
             $findings['critical'][] = 'merchant.shipping.country must be DE.';

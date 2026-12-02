@@ -70,7 +70,7 @@ return [
      | Editable in admin (/admin/zahlung). Defaults can be overridden in DB.
      */
     'payment_account' => [
-        'beneficiary' => env('SHOP_PAY_BENEFICIARY', 'F & B Forst und Brennholz GmbH'),
+        'beneficiary' => env('SHOP_PAY_BENEFICIARY', 'SAFIR FOREST TRANS SRL'),
         'bank_name' => env('SHOP_PAY_BANK_NAME', ''),
         'iban' => env('SHOP_PAY_IBAN', ''),
         'bic' => env('SHOP_PAY_BIC', ''),

@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Rückgabe & Widerruf')
-@section('meta_description', '14-tägiges Widerrufsrecht und Rückgabebedingungen der F & B Forst und Brennholz GmbH für Bestellungen nach Deutschland.')
+@section('meta_description', '14-tägiges Widerrufsrecht und Rückgabebedingungen der SAFIR FOREST TRANS SRL für Bestellungen nach Deutschland.')
 
 @section('content')
     @php

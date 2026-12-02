@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Bestellung bestätigt')
-@section('meta_description', 'Ihre Bestellung bei F & B Forst und Brennholz GmbH wurde erfolgreich aufgenommen.')
+@section('meta_description', 'Ihre Bestellung bei SAFIR FOREST TRANS SRL wurde erfolgreich aufgenommen.')
 
 @section('content')
     @php $nap = company_nap(); @endphp

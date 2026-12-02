@@ -16,7 +16,7 @@ class CheckoutPaymentDetailsTest extends TestCase
     public function test_confirmation_shows_payment_address_for_vorkasse(): void
     {
         ShopSetting::putGroup('payment_account', [
-            'beneficiary' => 'F & B Forst und Brennholz GmbH',
+            'beneficiary' => 'SAFIR FOREST TRANS SRL',
             'bank_name' => '',
             'iban' => '',
             'bic' => '',

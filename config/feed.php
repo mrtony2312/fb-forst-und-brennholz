@@ -2,15 +2,15 @@
 
 return [
 
-    'title' => env('FEED_TITLE', 'F & B Forst und Brennholz – Google Merchant Feed (DE)'),
+    'title' => env('FEED_TITLE', 'Safir Forest – Google Merchant Feed (DE)'),
     'description' => env('FEED_DESCRIPTION', 'Produktfeed für Google Merchant Center: Deutschland, Deutsch, EUR.'),
 
-    'brand' => env('MERCHANT_DEFAULT_BRAND', env('FEED_BRAND', 'F & B Forst und Brennholz')),
+    'brand' => env('MERCHANT_DEFAULT_BRAND', env('FEED_BRAND', 'Safir Forest')),
 
     'known_brands' => [
         'Invicta', 'La Nordica', 'FreePoint', 'Sannover', 'Pellini',
         'Edilkamin', 'Palazzetti', 'Scandic',
-        'F & B Forst und Brennholz',
+        'Safir Forest',
     ],
 
     'default_condition' => 'new',
@@ -63,7 +63,7 @@ return [
      | Prefer company_nap() / config('merchant.nap') in new code.
      */
     'company' => [
-        'legal_name' => 'F & B Forst und Brennholz GmbH',
+        'legal_name' => 'SAFIR FOREST TRANS SRL',
         'street' => 'Dekan-Schnitter-Straße 4',
         'postal_code' => '92366',
         'city' => 'Hohenfels',

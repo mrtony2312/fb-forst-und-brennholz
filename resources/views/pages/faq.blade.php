@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'FAQ')
-@section('meta_description', 'Häufige Fragen zu Lieferung, Zahlung, Rückgabe und Produkten der F & B Forst und Brennholz GmbH.')
+@section('meta_description', 'Häufige Fragen zu Lieferung, Zahlung, Rückgabe und Produkten der SAFIR FOREST TRANS SRL.')
 
 @section('content')
     @php
@@ -33,7 +33,7 @@
             ],
             [
                 'Wer ist der Verkäufer?',
-                ($nap['legal_name'] ?? 'F & B Forst und Brennholz GmbH').', '.($nap['address_line'] ?? '').'. '.$nap['hr_number'].', '.$nap['register_court'].'. Vollständige Angaben im Impressum.',
+                ($nap['legal_name'] ?? 'SAFIR FOREST TRANS SRL').', '.($nap['address_line'] ?? '').'. '.$nap['hr_number'].', '.$nap['register_court'].'. Vollständige Angaben im Impressum.',
             ],
             [
                 'Wie erreiche ich den Kundendienst?',

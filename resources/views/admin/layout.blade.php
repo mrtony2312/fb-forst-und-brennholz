@@ -20,6 +20,11 @@
 </head>
 <body>
     <div class="wrap">
+        <div style="text-align:center;margin-bottom:18px;">
+            <a href="{{ route('home') }}" style="display:inline-block;">
+                <img src="/assets/images/logo/logo-header.png?v=6" alt="Safir Forest" width="180" style="width:180px;height:auto;display:block;margin:0 auto;">
+            </a>
+        </div>
         @yield('content')
     </div>
 </body>

@@ -70,7 +70,7 @@ if (! function_exists('payment_account')) {
     function payment_account(): array
     {
         $defaults = [
-            'beneficiary' => (string) config('shop.payment_account.beneficiary', 'F & B Forst und Brennholz GmbH'),
+            'beneficiary' => (string) config('shop.payment_account.beneficiary', 'SAFIR FOREST TRANS SRL'),
             'bank_name' => (string) config('shop.payment_account.bank_name', ''),
             'iban' => (string) config('shop.payment_account.iban', ''),
             'bic' => (string) config('shop.payment_account.bic', ''),
@@ -102,8 +102,8 @@ if (! function_exists('company_nap')) {
         $feed = config('feed.company', []);
 
         return array_merge([
-            'legal_name' => $feed['legal_name'] ?? 'F & B Forst und Brennholz GmbH',
-            'brand_name' => 'F & B Forst und Brennholz',
+            'legal_name' => $feed['legal_name'] ?? 'SAFIR FOREST TRANS SRL',
+            'brand_name' => 'Safir Forest',
             'street' => $feed['street'] ?? 'Dekan-Schnitter-Straße 4',
             'postal_code' => $feed['postal_code'] ?? '92366',
             'locality' => $feed['city'] ?? 'Hohenfels',

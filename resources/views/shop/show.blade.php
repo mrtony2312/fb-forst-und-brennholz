@@ -180,7 +180,7 @@
                                             @if ($safeDescription !== '')
                                                 {!! $safeDescription !!}
                                             @else
-                                                <p class="text-caption">{{ $safeShort !== '' ? strip_tags($safeShort) : 'Von F & B Forst und Brennholz ausgewählter Holzbrennstoff.' }}</p>
+                                                <p class="text-caption">{{ $safeShort !== '' ? strip_tags($safeShort) : 'Von Safir Forest ausgewählter Holzbrennstoff.' }}</p>
                                             @endif
                                         </div>
                                     </div>

@@ -25,7 +25,7 @@ class AdminPaymentAccountTest extends TestCase
 
         $this->actingAs($admin)
             ->put(route('admin.payment.update'), [
-                'beneficiary' => 'F & B Forst und Brennholz GmbH',
+                'beneficiary' => 'SAFIR FOREST TRANS SRL',
                 'bank_name' => 'Beispielbank',
                 'iban' => 'DE89370400440532013000',
                 'bic' => 'COBADEFFXXX',

@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Impressum')
-@section('meta_description', 'Impressum und Anbieterkennzeichnung der F & B Forst und Brennholz GmbH, Hohenfels (Deutschland).')
+@section('meta_description', 'Impressum und Anbieterkennzeichnung der SAFIR FOREST TRANS SRL, Hohenfels (Deutschland).')
 
 @section('content')
     @php $nap = company_nap(); @endphp
@@ -57,7 +57,7 @@
                 @if (! empty($nap['vat_id']))
                     USt-IdNr.: {{ $nap['vat_id'] }}<br>
                 @endif
-                Rechtsform: {{ $nap['legal_form'] ?? 'Gesellschaft mit beschränkter Haftung (GmbH)' }}<br>
+                Rechtsform: {{ $nap['legal_form'] ?? 'Societate cu Răspundere Limitată (SRL)' }}<br>
                 Stammkapital: {{ $nap['share_capital'] ?? '25.100 €' }}<br>
                 Sitz: {{ $nap['locality'] ?? $nap['city'] }}, {{ $nap['region'] ?? 'Bayern' }}, {{ $nap['country_name'] ?? 'Deutschland' }}
             </p>

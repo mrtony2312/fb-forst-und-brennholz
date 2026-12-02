@@ -68,7 +68,7 @@ class GoogleFeedTest extends TestCase
         $pdp->assertSee('data-gmc-price="49.50"', false);
         $pdp->assertSee('Deutschland', false);
         $pdp->assertSee('EUR 0,00', false);
-        $pdp->assertSee('F & B Forst und Brennholz GmbH', false);
+        $pdp->assertSee('SAFIR FOREST TRANS SRL', false);
         $pdp->assertDontSee('wird bei der Bestellung berechnet', false);
 
         $this->assertStringContainsString('"price":"49.50"', $pdp->getContent());
@@ -90,7 +90,7 @@ class GoogleFeedTest extends TestCase
         $this->get('/impressum')
             ->assertOk()
             ->assertSee('HRB 40744', false)
-            ->assertSee('F & B Forst und Brennholz GmbH', false);
+            ->assertSee('SAFIR FOREST TRANS SRL', false);
         $this->get('/kasse')->assertRedirect();
     }
 }

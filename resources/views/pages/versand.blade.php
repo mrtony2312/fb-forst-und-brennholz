@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Versand & Lieferung')
-@section('meta_description', 'Kostenlose Lieferung nach Deutschland in 2–5 Werktagen. Versandpolitik der F & B Forst und Brennholz GmbH.')
+@section('meta_description', 'Kostenlose Lieferung nach Deutschland in 2–5 Werktagen. Versandpolitik der SAFIR FOREST TRANS SRL.')
 
 @section('content')
     @php
@@ -46,7 +46,7 @@
 
             <h5>Kontakt Versand</h5>
             <p>
-                {{ $nap['legal_name'] ?? 'F & B Forst und Brennholz GmbH' }} ·
+                {{ $nap['legal_name'] ?? 'SAFIR FOREST TRANS SRL' }} ·
                 <a href="mailto:{{ $nap['email'] }}">{{ $nap['email'] }}</a> ·
                 <a href="tel:{{ $nap['telephone'] }}">{{ $nap['telephone_display'] }}</a>
             </p>

@@ -1,6 +1,6 @@
-# F & B Forst und Brennholz — Boutique en ligne
+# Safir Forest — Boutique en ligne
 
-Boutique e-commerce Laravel pour **F & B Forst und Brennholz GmbH**, vendeur de bois de chauffage (Brennholz), granulés de bois (Pellets), briquettes et bois densifié, basé à Hohenfels (Bavière, Allemagne).
+Boutique e-commerce Laravel pour **SAFIR FOREST TRANS SRL**, vendeur de bois de chauffage (Brennholz), granulés de bois (Pellets), briquettes et bois densifié, basé à Hohenfels (Bavière, Allemagne).
 
 Le site propose la vente en ligne de combustibles bois avec livraison **gratuite en Allemagne en 2 à 5 jours ouvrés**.
 
@@ -43,7 +43,7 @@ php artisan serve
 
 ## Informations légales de l'entreprise
 
-- **Raison sociale** : F & B Forst und Brennholz GmbH
+- **Raison sociale** : SAFIR FOREST TRANS SRL
 - **Adresse** : Dekan-Schnitter-Straße 4, 92366 Hohenfels, Allemagne
 - **Registergericht** : Amtsgericht Nürnberg
 - **N° registre** : HRB 40744
@@ -53,7 +53,7 @@ php artisan serve
 ## Politique de livraison (marché DE)
 
 - Livraison **gratuite en Allemagne**, sans montant minimum (`App\Services\Cart::shipping()` = `0.0`).
-- Checkout force le pays `DE` (vendeur NAP = GmbH allemande F & B).
+- Checkout force le pays `DE` (vendeur NAP = SRL Safir Forest).
 - Délai annoncé storefront + GMC : **2 à 5 jours ouvrés** (`config/merchant.php` → `min_days` / `max_days`, affiché via `shipping_summary()`).
 - Handling feed GMC : `handling_min` / `handling_max` dans `config/merchant.php` (source de vérité pour le feed XML/TSV).
 - Prix catalogue **TTC en EUR** (MwSt DE 19 %).

@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Kontakt')
-@section('meta_description', 'Kontaktieren Sie F & B Forst und Brennholz GmbH in Hohenfels: Telefon, E-Mail und Kontaktformular. Mo–Fr 08:00–18:00.')
+@section('meta_description', 'Kontaktieren Sie SAFIR FOREST TRANS SRL in Hohenfels: Telefon, E-Mail und Kontaktformular. Mo–Fr 08:00–18:00.')
 
 @section('content')
     @php $nap = company_nap(); @endphp

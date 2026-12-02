@@ -28,6 +28,7 @@ Disallow: /wunschliste
 
 # Merchant / shopping crawlers need product + policy pages
 User-agent: Googlebot-Image
+Allow: /
 Allow: /media
 Allow: /storage
 Allow: /assets

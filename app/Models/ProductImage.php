@@ -21,7 +21,14 @@ class ProductImage extends Model
     {
         // stored as "assets/images/<cat>/<slug>/01.jpg" -> served from public/media/...
         $rel = preg_replace('#^assets/images/#', '', (string) $this->path);
+        $url = '/media/'.ltrim((string) $rel, '/');
 
-        return '/media/'.ltrim($rel, '/');
+        // Cache-bust query for Merchant re-crawls when the file changes on disk.
+        $abs = public_path('media/'.ltrim((string) $rel, '/'));
+        if (is_file($abs)) {
+            $url .= '?v='.filemtime($abs);
+        }
+
+        return $url;
     }
 }

@@ -572,7 +572,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/holzpellets-badger-palette-65-saecke-15-kg/01.webp",
+                    "file": "assets/images/holzpellets/holzpellets-badger-palette-65-saecke-15-kg/01.jpg",
                     "alt": "Holzpellets BADGER – Palette mit 65 Säcke à 15 kg",
                     "position": 0,
                     "is_primary": true,
@@ -695,7 +695,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/pellets-forest-pellets-1-2-palette-36-saecke-15-kg/01.webp",
+                    "file": "assets/images/holzpellets/pellets-forest-pellets-1-2-palette-36-saecke-15-kg/01.jpg",
                     "alt": "Pellets Forest Pellets – Halbe Palette mit 36 Säcke à 15 kg",
                     "position": 0,
                     "is_primary": true,
@@ -1059,7 +1059,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzpellets/pellets-arapellet-en-a1-din-palette-77-saecke-15-kg/02.webp",
+                    "file": "assets/images/holzpellets/pellets-arapellet-en-a1-din-palette-77-saecke-15-kg/02.jpg",
                     "alt": "Pellets Arapellet (En+ A1, Din+) – Palette mit 77 Säcke à 15 Kg",
                     "position": 1,
                     "is_primary": false,
@@ -1526,7 +1526,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/pellet-total-premium-palette-66-saecke-15-kg/01.webp",
+                    "file": "assets/images/holzpellets/pellet-total-premium-palette-66-saecke-15-kg/01.jpg",
                     "alt": "Pellet Total Premium – Palette mit 66 Säcke à 15 kg",
                     "position": 0,
                     "is_primary": true,
@@ -1574,14 +1574,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/pellet-helios-palette-65-saecke-15-kg-100-nadelholz/01.webp",
+                    "file": "assets/images/holzpellets/pellet-helios-palette-65-saecke-15-kg-100-nadelholz/01.jpg",
                     "alt": "Pellet HELIOS – Palette mit 65 Säcke à 15 kg – 100% Nadelholz",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzpellets/pellet-helios-palette-65-saecke-15-kg-100-nadelholz/02.webp",
+                    "file": "assets/images/holzpellets/pellet-helios-palette-65-saecke-15-kg-100-nadelholz/02.jpg",
                     "alt": "Pellet HELIOS – Palette mit 65 Säcke à 15 kg – 100% Nadelholz",
                     "position": 1,
                     "is_primary": false,
@@ -1766,14 +1766,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/palette-65-saecke-15-kg/01.webp",
+                    "file": "assets/images/holzpellets/palette-65-saecke-15-kg/01.jpg",
                     "alt": "Palette mit 65 Säcke à 15 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzpellets/palette-65-saecke-15-kg/02.webp",
+                    "file": "assets/images/holzpellets/palette-65-saecke-15-kg/02.jpg",
                     "alt": "Palette mit 65 Säcke à 15 kg",
                     "position": 1,
                     "is_primary": false,
@@ -1814,14 +1814,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/palette-pellets-total-premium/01.webp",
+                    "file": "assets/images/holzpellets/palette-pellets-total-premium/01.jpg",
                     "alt": "Palette mit Pellets TOTAL PREMIUM",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzpellets/palette-pellets-total-premium/02.webp",
+                    "file": "assets/images/holzpellets/palette-pellets-total-premium/02.jpg",
                     "alt": "Palette mit Pellets TOTAL PREMIUM",
                     "position": 1,
                     "is_primary": false,
@@ -1862,14 +1862,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzpellets/pellet-excellent-pellets-palette-65-saecke-15-kg/01.webp",
+                    "file": "assets/images/holzpellets/pellet-excellent-pellets-palette-65-saecke-15-kg/01.jpg",
                     "alt": "Pellet Excellent Pellets – Palette mit 65 Säcke à 15 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzpellets/pellet-excellent-pellets-palette-65-saecke-15-kg/02.webp",
+                    "file": "assets/images/holzpellets/pellet-excellent-pellets-palette-65-saecke-15-kg/02.jpg",
                     "alt": "Pellet Excellent Pellets – Palette mit 65 Säcke à 15 kg",
                     "position": 1,
                     "is_primary": false,
@@ -3646,7 +3646,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/holzpellets-din-plus-palette-975-kg/01.webp",
+                    "file": "assets/images/brennholz/holzpellets-din-plus-palette-975-kg/01.jpg",
                     "alt": "Holzpellets DIN plus – Palette 975 kg",
                     "position": 0,
                     "is_primary": true,
@@ -3687,7 +3687,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/holzpellets-mit-65-sacken-a-15-kg/01.webp",
+                    "file": "assets/images/brennholz/holzpellets-mit-65-sacken-a-15-kg/01.jpg",
                     "alt": "Holzpellets mit 65 Säcken à 15 kg",
                     "position": 0,
                     "is_primary": true,
@@ -3728,7 +3728,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/pellet-sunfire-palette-mit-70-sacken-a-15-kg/01.webp",
+                    "file": "assets/images/brennholz/pellet-sunfire-palette-mit-70-sacken-a-15-kg/01.jpg",
                     "alt": "Pellet SunFire – Palette mit 70 Säcken à 15 kg",
                     "position": 0,
                     "is_primary": true,
@@ -3769,7 +3769,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/holzpellets-valboval-pellet-palette-mit-65-sacken-a-15-kg/01.webp",
+                    "file": "assets/images/brennholz/holzpellets-valboval-pellet-palette-mit-65-sacken-a-15-kg/01.jpg",
                     "alt": "Holzpellets VALBOVAL Pellet – Palette MIT 65 SÄCKEN à 15 KG",
                     "position": 0,
                     "is_primary": true,
@@ -3810,7 +3810,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/holzpellets-premiumcrepito/01.webp",
+                    "file": "assets/images/brennholz/holzpellets-premiumcrepito/01.jpg",
                     "alt": "Holzpellets Premium Crépito",
                     "position": 0,
                     "is_primary": true,
@@ -4043,7 +4043,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/brennholz-scheit-hainscheit-270kg/01.webp",
+                    "file": "assets/images/brennholz/brennholz-scheit-hainscheit-270kg/01.jpg",
                     "alt": "Brennholz Buche Hainbuche 270kg",
                     "position": 0,
                     "is_primary": true,
@@ -4084,14 +4084,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/brennholz-hainscheit-1rm-box-25-cm/01.webp",
+                    "file": "assets/images/brennholz/brennholz-hainscheit-1rm-box-25-cm/01.jpg",
                     "alt": "Brennholz Hainbuche 1RM Box 25 cm",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/brennholz/brennholz-hainscheit-1rm-box-25-cm/02.webp",
+                    "file": "assets/images/brennholz/brennholz-hainscheit-1rm-box-25-cm/02.jpg",
                     "alt": "Brennholz Hainbuche 1RM Box 25 cm",
                     "position": 1,
                     "is_primary": false,
@@ -4132,7 +4132,7 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/brennholz/brennholz-80-sacke-birkenholz-25cm-100-trocken/01.webp",
+                    "file": "assets/images/brennholz/brennholz-80-sacke-birkenholz-25cm-100-trocken/01.jpg",
                     "alt": "Brennholz 80 Säcke Birkenholz – 25cm – 100% trocken",
                     "position": 0,
                     "is_primary": true,
@@ -4680,14 +4680,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-100-nadelholz-palette-960-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-100-nadelholz-palette-960-kg/01.jpg",
                     "alt": "Holzbrikett – 100 % Nadelholz – Palette mit 960 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-100-nadelholz-palette-960-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-100-nadelholz-palette-960-kg/02.jpg",
                     "alt": "Holzbrikett – 100 % Nadelholz – Palette mit 960 kg",
                     "position": 1,
                     "is_primary": false,
@@ -4906,14 +4906,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-1-2-palette-480-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-1-2-palette-480-kg/01.jpg",
                     "alt": "Holzbrikett – Nachtbriketts – Halbe Palette mit 480 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-1-2-palette-480-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-1-2-palette-480-kg/02.jpg",
                     "alt": "Holzbrikett – Nachtbriketts – Halbe Palette mit 480 kg",
                     "position": 1,
                     "is_primary": false,
@@ -4954,14 +4954,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-palette-960-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-palette-960-kg/01.jpg",
                     "alt": "Holzbrikett – Nachtbriketts – Palette mit 960 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-palette-960-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-scheite-nuit-palette-960-kg/02.jpg",
                     "alt": "Holzbrikett – Nachtbriketts – Palette mit 960 kg",
                     "position": 1,
                     "is_primary": false,
@@ -5002,14 +5002,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-palette-1-tonne/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-palette-1-tonne/01.jpg",
                     "alt": "Holzbrikett – Laubholz – Palette mit 1 Tonne",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-palette-1-tonne/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-palette-1-tonne/02.jpg",
                     "alt": "Holzbrikett – Laubholz – Palette mit 1 Tonne",
                     "position": 1,
                     "is_primary": false,
@@ -5050,14 +5050,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-1-2-palette-480-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-1-2-palette-480-kg/01.jpg",
                     "alt": "Holzbrikett – Laubholz + Nadelholz – Halbe Palette mit 480 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-1-2-palette-480-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-1-2-palette-480-kg/02.jpg",
                     "alt": "Holzbrikett – Laubholz + Nadelholz – Halbe Palette mit 480 kg",
                     "position": 1,
                     "is_primary": false,
@@ -5098,14 +5098,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-palette-960-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-palette-960-kg/01.jpg",
                     "alt": "Holzbrikett – Laubholz + Nadelholz – Palette mit 960 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-palette-960-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-feuillus-nadelholz-palette-960-kg/02.jpg",
                     "alt": "Holzbrikett – Laubholz + Nadelholz – Palette mit 960 kg",
                     "position": 1,
                     "is_primary": false,
@@ -5146,14 +5146,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-nadelholz-palette-960-kg/01.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-nadelholz-palette-960-kg/01.jpg",
                     "alt": "Holzbrikett – Nadelholz – Palette mit 960 kg",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/holzbriketts/bois-densifie-nadelholz-palette-960-kg/02.webp",
+                    "file": "assets/images/holzbriketts/bois-densifie-nadelholz-palette-960-kg/02.jpg",
                     "alt": "Holzbrikett – Nadelholz – Palette mit 960 kg",
                     "position": 1,
                     "is_primary": false,
@@ -5977,14 +5977,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-50cm-palette-25-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-50cm-palette-25-steres/01.jpg",
                     "alt": "Mischung Hartholz – 50cm – Palette mit 2,5 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-50cm-palette-25-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-50cm-palette-25-steres/02.jpg",
                     "alt": "Mischung Hartholz – 50cm – Palette mit 2,5 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6025,14 +6025,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-45cm-palette-26-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-45cm-palette-26-steres/01.jpg",
                     "alt": "Mischung Hartholz – 45cm – Palette mit 2,6 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-45cm-palette-26-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-45cm-palette-26-steres/02.jpg",
                     "alt": "Mischung Hartholz – 45cm – Palette mit 2,6 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6073,14 +6073,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-40cm-palette-27-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-40cm-palette-27-steres/01.jpg",
                     "alt": "Mischung Hartholz – 40cm – Palette mit 2,7 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-40cm-palette-27-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-40cm-palette-27-steres/02.jpg",
                     "alt": "Mischung Hartholz – 40cm – Palette mit 2,7 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6121,14 +6121,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-33cm-palette-29-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-33cm-palette-29-steres/01.jpg",
                     "alt": "Mischung Hartholz – 33cm – Palette mit 2,9 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-33cm-palette-29-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-33cm-palette-29-steres/02.jpg",
                     "alt": "Mischung Hartholz – 33cm – Palette mit 2,9 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6169,14 +6169,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-30cm-palette-3-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-30cm-palette-3-steres/01.jpg",
                     "alt": "Mischung Hartholz -30cm – Palette mit 3 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-30cm-palette-3-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-30cm-palette-3-steres/02.jpg",
                     "alt": "Mischung Hartholz -30cm – Palette mit 3 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6217,14 +6217,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-25cm-palette-33-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-25cm-palette-33-steres/01.jpg",
                     "alt": "Mischung Hartholz -25cm – Palette mit 3,3 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-25cm-palette-33-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-25cm-palette-33-steres/02.jpg",
                     "alt": "Mischung Hartholz -25cm – Palette mit 3,3 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6265,14 +6265,14 @@
             ],
             "images": [
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-1m-palette-2-steres/01.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-1m-palette-2-steres/01.jpg",
                     "alt": "Mischung Hartholz – 1m – Palette mit 2 Ster",
                     "position": 0,
                     "is_primary": true,
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/melange-holz-durs-1m-palette-2-steres/02.webp",
+                    "file": "assets/images/kaminholz/melange-holz-durs-1m-palette-2-steres/02.jpg",
                     "alt": "Mischung Hartholz – 1m – Palette mit 2 Ster",
                     "position": 1,
                     "is_primary": false,
@@ -6320,7 +6320,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/1m-1-palette-2-steres/02.webp",
+                    "file": "assets/images/kaminholz/1m-1-palette-2-steres/02.jpg",
                     "alt": "1M – 1 Palette (2 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6368,7 +6368,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/25-cm-1-palette-3-3-steres/02.webp",
+                    "file": "assets/images/kaminholz/25-cm-1-palette-3-3-steres/02.jpg",
                     "alt": "25 cm – 1 Palette (3.3 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6416,7 +6416,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/30-cm-1-palette-3-steres/02.webp",
+                    "file": "assets/images/kaminholz/30-cm-1-palette-3-steres/02.jpg",
                     "alt": "30 cm – 1 Palette (3 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6464,7 +6464,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/33-cm-1-palette-29-steres/02.webp",
+                    "file": "assets/images/kaminholz/33-cm-1-palette-29-steres/02.jpg",
                     "alt": "33 cm – 1 Palette (2,9 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6512,7 +6512,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/40-cm-1-palette-2-7-steres/02.webp",
+                    "file": "assets/images/kaminholz/40-cm-1-palette-2-7-steres/02.jpg",
                     "alt": "40 cm – 1 Palette (2.7 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6560,7 +6560,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/45-cm-1-palette-2-6-steres/02.webp",
+                    "file": "assets/images/kaminholz/45-cm-1-palette-2-6-steres/02.jpg",
                     "alt": "45 cm – 1 Palette (2.6 Ster)",
                     "position": 1,
                     "is_primary": false,
@@ -6608,7 +6608,7 @@
                     "source": null
                 },
                 {
-                    "file": "assets/images/kaminholz/50-cm-1-palette-2-5-steres/02.webp",
+                    "file": "assets/images/kaminholz/50-cm-1-palette-2-5-steres/02.jpg",
                     "alt": "50 cm – 1 Palette (2.5 Ster)",
                     "position": 1,
                     "is_primary": false,

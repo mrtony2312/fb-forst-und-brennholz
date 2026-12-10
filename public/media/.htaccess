@@ -1,0 +1,4 @@
+# Extensionless product photos are JPEGs. Without this, Google fetches them with no Content-Type.
+<FilesMatch "^[^.]+$">
+    ForceType image/jpeg
+</FilesMatch>

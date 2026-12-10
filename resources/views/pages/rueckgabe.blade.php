@@ -37,8 +37,7 @@
                     oder telefonisch unter
                     <a href="tel:{{ $nap['telephone'] }}">{{ $nap['telephone_display'] }}</a>
                     und nennen Sie Ihre Bestellnummer.</li>
-                <li>Sie erhalten von uns die Rücksendeadresse und eine Bestätigung.</li>
-                <li>Senden Sie die Ware vollständig und gut verpackt an die Rücksendeadresse unten.</li>
+                <li>Senden Sie die Ware vollständig und gut verpackt an die Rücksendeadresse unten. Eine Bestätigung erhalten Sie per E-Mail.</li>
             </ol>
 
             <h5>Rücksendeadresse</h5>

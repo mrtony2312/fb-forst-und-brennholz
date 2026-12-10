@@ -2,15 +2,20 @@
 
 return [
 
-    'title' => env('FEED_TITLE', 'Safir Forest – Google Merchant Feed (DE)'),
+    'title' => env('FEED_TITLE', 'F & B Forst und Brennholz – Google Merchant Feed (DE)'),
     'description' => env('FEED_DESCRIPTION', 'Produktfeed für Google Merchant Center: Deutschland, Deutsch, EUR.'),
 
-    'brand' => env('MERCHANT_DEFAULT_BRAND', env('FEED_BRAND', 'Safir Forest')),
+    'brand' => env('MERCHANT_DEFAULT_BRAND', env('FEED_BRAND', 'F & B Forst und Brennholz')),
 
     'known_brands' => [
         'Invicta', 'La Nordica', 'FreePoint', 'Sannover', 'Pellini',
-        'Edilkamin', 'Palazzetti', 'Scandic',
-        'Safir Forest',
+        'Edilkamin', 'Palazzetti', 'Scandic', 'Austroflamm', 'Interstoves', 'Extraflame', 'Godin', 'MCZ', 'FM',
+        'F & B Forst und Brennholz',
+    ],
+
+    // Wholesale truck loads are not the 2–5 day parcel offer.
+    'excluded_name_patterns' => [
+        '/\bLKW\b/iu',
     ],
 
     'default_condition' => 'new',
@@ -43,7 +48,11 @@ return [
         'zubehoer' => '6229',
         'oefen' => '606',
         'kaminoefen' => '606',
+        'pelletoefen' => '606',
         'kamineinsaetze' => '6431',
+        'holzpellets' => '6229',
+        'scheitholz' => '6229',
+        'holzbriketts' => '6229',
     ],
 
     'content_language' => env('MERCHANT_CONTENT_LANGUAGE', env('FEED_CONTENT_LANGUAGE', 'de')),
@@ -63,7 +72,7 @@ return [
      | Prefer company_nap() / config('merchant.nap') in new code.
      */
     'company' => [
-        'legal_name' => 'SAFIR FOREST TRANS SRL',
+        'legal_name' => 'F & B Forst und Brennholz GmbH',
         'street' => 'Dekan-Schnitter-Straße 4',
         'postal_code' => '92366',
         'city' => 'Hohenfels',

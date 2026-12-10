@@ -13,6 +13,12 @@
 
     RewriteEngine On
 
+    # Old Merchant image URLs have no extension. Serve the .jpg when it exists,
+    # even if a leftover extensionless file is still on the server.
+    RewriteCond %{REQUEST_URI} !\.(jpe?g|png|webp|gif)$ [NC]
+    RewriteCond %{REQUEST_FILENAME}.jpg -f
+    RewriteRule ^media/(.+)$ media/$1.jpg [L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

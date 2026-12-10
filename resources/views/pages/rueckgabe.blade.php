@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Rückgabe & Widerruf')
-@section('meta_description', '14-tägiges Widerrufsrecht und Rückgabebedingungen der SAFIR FOREST TRANS SRL für Bestellungen nach Deutschland.')
+@section('meta_description', '14-tägiges Widerrufsrecht und Rückgabebedingungen der F & B Forst und Brennholz GmbH für Bestellungen nach Deutschland.')
 
 @section('content')
     @php
@@ -38,8 +38,17 @@
                     <a href="tel:{{ $nap['telephone'] }}">{{ $nap['telephone_display'] }}</a>
                     und nennen Sie Ihre Bestellnummer.</li>
                 <li>Sie erhalten von uns die Rücksendeadresse und eine Bestätigung.</li>
-                <li>Senden Sie die Ware vollständig und gut verpackt an die mitgeteilte Adresse in Deutschland.</li>
+                <li>Senden Sie die Ware vollständig und gut verpackt an die Rücksendeadresse unten.</li>
             </ol>
+
+            <h5>Rücksendeadresse</h5>
+            <p>
+                {{ $nap['legal_name'] }}<br>
+                {{ $nap['operating_address']['street'] ?? 'Haarziegelhütte 10a' }}<br>
+                {{ $nap['operating_address']['postal_code'] ?? '92366' }} {{ $nap['operating_address']['locality'] ?? 'Hohenfels' }}<br>
+                {{ $nap['operating_address']['country_name'] ?? 'Deutschland' }}
+            </p>
+            <p class="text-caption">Das ist unser Lager in Deutschland. Die Rücksendung bleibt im Inland.</p>
 
             <h5>Rücksendekosten</h5>
             <p>
@@ -56,7 +65,7 @@
             <p>
                 Nach Eingang und Prüfung der Ware erstatten wir den Kaufpreis innerhalb von
                 <strong>{{ $refundDays }} Tagen</strong> auf dem ursprünglichen Zahlungsweg
-                (abzüglich allfälliger von der Kundschaft zu tragender Rücksendekosten, sofern vereinbart).
+                (abzüglich der von der Kundschaft zu tragenden Rücksendekosten, sofern vereinbart).
             </p>
 
             <h5>Mängel / Garantie</h5>

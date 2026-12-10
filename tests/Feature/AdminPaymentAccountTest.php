@@ -25,17 +25,17 @@ class AdminPaymentAccountTest extends TestCase
 
         $this->actingAs($admin)
             ->put(route('admin.payment.update'), [
-                'beneficiary' => 'SAFIR FOREST TRANS SRL',
+                'beneficiary' => 'F & B Forst und Brennholz GmbH',
                 'bank_name' => 'Beispielbank',
                 'iban' => 'DE89370400440532013000',
                 'bic' => 'COBADEFFXXX',
-                'address' => 'Bahnhofstrasse 2, 5600 Lenzburg AG',
+                'address' => 'Haarziegelhütte 10a, 92366 Hohenfels, Deutschland',
                 'reference_hint' => 'Bestellnummer angeben',
             ])
             ->assertRedirect(route('admin.payment.edit'));
 
         $stored = ShopSetting::getGroup('payment_account');
-        $this->assertSame('Bahnhofstrasse 2, 5600 Lenzburg AG', $stored['address']);
+        $this->assertSame('Haarziegelhütte 10a, 92366 Hohenfels, Deutschland', $stored['address']);
         $this->assertSame('DE89370400440532013000', $stored['iban']);
     }
 }

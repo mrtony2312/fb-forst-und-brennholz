@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Bestellung')
-@section('meta_description', 'Bestellung abschließen bei SAFIR FOREST TRANS SRL – sichere Bestellung, Lieferung Deutschland, Preise inkl. MwSt.')
+@section('meta_description', 'Bestellung abschließen bei F & B Forst und Brennholz GmbH – sichere Bestellung, Lieferung Deutschland, Preise inkl. MwSt.')
 
 @section('content')
     @php
@@ -22,7 +22,7 @@
             <div class="row g-4 mb-4">
                 <div class="col-md-4">
                     <div class="p-3 rounded-16 h-100" style="border:1px solid #e8e0d6;">
-                        <strong style="color:#3cb54a;">{{ shipping_summary() }}</strong>
+                        <strong style="color:#3cb54a;">{{ $cart->items()->contains(fn ($row) => shipping_summary_for_name($row['product']->name) !== shipping_summary()) ? 'Ein Artikel im Warenkorb wird nach Terminabsprache geliefert, nicht in 2 bis 5 Werktagen.' : shipping_summary() }}</strong>
                         <div class="text-caption mt-1">Versandkosten {{ shop_money(0) }} · nur Deutschland</div>
                     </div>
                 </div>

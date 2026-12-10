@@ -16,11 +16,11 @@ class CheckoutPaymentDetailsTest extends TestCase
     public function test_confirmation_shows_payment_address_for_vorkasse(): void
     {
         ShopSetting::putGroup('payment_account', [
-            'beneficiary' => 'SAFIR FOREST TRANS SRL',
+            'beneficiary' => 'F & B Forst und Brennholz GmbH',
             'bank_name' => '',
             'iban' => '',
             'bic' => '',
-            'address' => 'Bahnhofstrasse 2, 5600 Lenzburg AG',
+            'address' => 'Haarziegelhütte 10a, 92366 Hohenfels, Deutschland',
             'reference_hint' => 'Bitte Bestellnummer angeben.',
         ]);
 
@@ -53,7 +53,7 @@ class CheckoutPaymentDetailsTest extends TestCase
         $this->get(route('checkout.confirmation', $order->reference))
             ->assertOk()
             ->assertSee('Zahlungsinformationen', false)
-            ->assertSee('Bahnhofstrasse 2, 5600 Lenzburg AG', false)
+            ->assertSee('Haarziegelhütte 10a, 92366 Hohenfels, Deutschland', false)
             ->assertSee('Adresse:', false);
     }
 }

@@ -22,7 +22,9 @@ class DescriptionSanitizer
             $text = trim($fallback);
         }
 
-        if ($text !== '' && ! str_contains(mb_strtolower($text), 'nach deutschland')) {
+        $lower = mb_strtolower($text);
+
+        if ($text !== '' && ! str_contains($lower, 'nach deutschland') && ! str_contains($lower, 'terminabsprache')) {
             $text = trim($text).$suffix;
         }
 

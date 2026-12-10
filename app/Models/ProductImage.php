@@ -11,6 +11,23 @@ class ProductImage extends Model
 
     protected $casts = ['is_primary' => 'boolean'];
 
+    public static function mediaRelativePath(string $path): string
+    {
+        $rel = ltrim((string) (preg_replace('#^assets/images/#', '', $path) ?? $path), '/');
+
+        if ($rel === '' || preg_match('/\.(jpe?g|png|webp|gif)$/i', $rel) === 1) {
+            return $rel;
+        }
+
+        foreach (['jpg', 'jpeg', 'png', 'webp'] as $extension) {
+            if (is_file(public_path('media/'.$rel.'.'.$extension))) {
+                return $rel.'.'.$extension;
+            }
+        }
+
+        return $rel;
+    }
+
     public function product(): BelongsTo
     {
         return $this->belongsTo(Product::class);
@@ -20,15 +37,6 @@ class ProductImage extends Model
     public function getUrlAttribute(): string
     {
         // stored as "assets/images/<cat>/<slug>/01.jpg" -> served from public/media/...
-        $rel = preg_replace('#^assets/images/#', '', (string) $this->path);
-        $url = '/media/'.ltrim((string) $rel, '/');
-
-        // Cache-bust query for Merchant re-crawls when the file changes on disk.
-        $abs = public_path('media/'.ltrim((string) $rel, '/'));
-        if (is_file($abs)) {
-            $url .= '?v='.filemtime($abs);
-        }
-
-        return $url;
+        return '/media/'.ltrim(self::mediaRelativePath((string) $this->path), '/');
     }
 }

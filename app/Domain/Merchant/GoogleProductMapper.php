@@ -55,7 +55,7 @@ class GoogleProductMapper
             title: TitleBuilder::build((string) $product->name, $brand),
             description: DescriptionSanitizer::plain(
                 $product->description ?: $product->short_description,
-                trim($brand.' '.(string) $product->name.' – Brennholz und Holzpellets von SAFIR FOREST TRANS SRL, Lieferung nach Deutschland.')
+                trim($brand.' '.(string) $product->name.' – Brennholz und Holzpellets von F & B Forst und Brennholz GmbH, Lieferung nach Deutschland.')
             ),
             link: gmc_absolute_url(route('product.show', $product->slug)),
             imageLink: gmc_absolute_url($primary->url),
@@ -128,6 +128,12 @@ class GoogleProductMapper
             return false;
         }
 
+        foreach ((array) config('feed.excluded_name_patterns', []) as $pattern) {
+            if (is_string($pattern) && $pattern !== '' && preg_match($pattern, (string) $product->name) === 1) {
+                return false;
+            }
+        }
+
         // Only submit buyable stock — avoids limited approvals from unavailable offers.
         if (! $product->in_stock) {
             return false;
@@ -157,14 +163,23 @@ class GoogleProductMapper
         $name = (string) $product->name;
 
         foreach ($known as $brand) {
-            if (stripos($name, (string) $brand) !== false) {
-                return (string) $brand;
+            $brand = (string) $brand;
+            if ($brand === '') {
+                continue;
+            }
+
+            $matched = mb_strlen($brand) < 4
+                ? preg_match('/\b'.preg_quote($brand, '/').'\b/u', $name) === 1
+                : stripos($name, $brand) !== false;
+
+            if ($matched) {
+                return $brand;
             }
         }
 
-        $fallback = trim((string) config('feed.brand', config('merchant.default_brand', 'Safir Forest')));
+        $fallback = trim((string) config('feed.brand', config('merchant.default_brand', 'F & B Forst und Brennholz')));
 
-        return $fallback !== '' ? $fallback : 'Safir Forest';
+        return $fallback !== '' ? $fallback : 'F & B Forst und Brennholz';
     }
 
     private function googleCategory(Product $product): string

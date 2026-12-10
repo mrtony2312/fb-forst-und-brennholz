@@ -112,7 +112,7 @@ return [
 
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'info@fbforstundbrennholzgmbh.com'),
-        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Safir Forest')),
+        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'F & B Forst und Brennholz')),
     ],
 
     /*
@@ -126,7 +126,7 @@ return [
 
     'admin' => [
         'address' => env('MAIL_ADMIN_ADDRESS', env('MAIL_FROM_ADDRESS', 'info@fbforstundbrennholzgmbh.com')),
-        'name' => env('MAIL_ADMIN_NAME', 'Safir Forest — Bestellannahme'),
+        'name' => env('MAIL_ADMIN_NAME', 'F & B Forst und Brennholz — Bestellannahme'),
     ],
 
 ];

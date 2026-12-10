@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Allgemeine Geschäftsbedingungen')
-@section('meta_description', 'AGB der SAFIR FOREST TRANS SRL: Preise inkl. MwSt, Lieferung DE, Zahlung, Widerruf und Haftung.')
+@section('meta_description', 'AGB der F & B Forst und Brennholz GmbH: Preise inkl. MwSt, Lieferung DE, Zahlung, Widerruf und Haftung.')
 
 @section('content')
     @php
@@ -42,7 +42,7 @@
             <p>
                 Alle Preise verstehen sich in <strong>{{ shop_currency() }}</strong> als <strong>Endpreise inklusive</strong>
                 der gesetzlichen deutschen Mehrwertsteuer (MwSt, Normalsatz {{ $vat }}&nbsp;%).
-                Allfällige Rabatte oder Aktionspreise sind auf der Produktseite klar ausgewiesen.
+                Etwaige Rabatte oder Aktionspreise sind auf der Produktseite klar ausgewiesen.
             </p>
             <p>
                 Verfügbare Zahlungsarten: <strong>{{ payment_methods_text() }}</strong>.

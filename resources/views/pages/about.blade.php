@@ -1,7 +1,7 @@
 @extends('layouts.omniva')
 
 @section('title', 'Über uns')
-@section('meta_description', 'SAFIR FOREST TRANS SRL in Hohenfels: Brennholz, Pellets und Briketts – transparent, mit kostenloser Lieferung in Deutschland.')
+@section('meta_description', 'F & B Forst und Brennholz GmbH in Hohenfels: Brennholz, Pellets und Briketts – transparent, mit kostenloser Lieferung in Deutschland.')
 
 @php
     $img = fn ($n, $fallback = 'assets/images/item/item-bg.jpg') =>
@@ -10,7 +10,7 @@
 @endphp
 
 @section('content')
-    @include('partials.page-title', ['pageTitle' => 'Über Safir Forest', 'titleImageSlug' => 'about-1'])
+    @include('partials.page-title', ['pageTitle' => 'Über F & B Forst und Brennholz', 'titleImageSlug' => 'about-1'])
     <section class="flat-spacing-9">
         <div class="container">
             <div class="row align-items-center g-4 mb-5">
@@ -18,22 +18,23 @@
                     <img src="{{ $img('about-1') }}" alt="Brennholzlager {{ $nap['legal_name'] }}" class="rounded-16 w-100" style="max-height:420px;object-fit:cover;">
                 </div>
                 <div class="col-lg-6">
-                    <h4 class="mb-3">Qualität direkt vom Anbieter</h4>
+                    <h4 class="mb-3">Brennholz vom Fachhändler</h4>
                     <p>
                         Die <strong>{{ $nap['legal_name'] }}</strong> mit Sitz in
                         {{ $nap['locality'] ?? $nap['city'] }} ({{ $nap['region'] ?? 'Bayern' }}, {{ $nap['country_name'] ?? 'Deutschland' }})
-                        vertreibt Brennholz, Kaminholz, Holzpellets, Holzbriketts und passendes Zubehör
-                        über unseren Online-Shop.
+                        ist Händler für Brennholz, Kaminholz, Holzpellets, Holzbriketts und passende Öfen.
+                        Markenöfen und Markenpellets stammen von den genannten Herstellern. Wir sind nicht der Hersteller dieser Marken.
                     </p>
                     <p>
-                        Anbieter: <strong>{{ $nap['legal_name'] }}</strong>
-                        ({{ $nap['legal_form'] ?? 'SRL' }}).
+                        Wir sind eine eingetragene deutsche GmbH
+                        ({{ $nap['register_court'] ?? 'Amtsgericht Nürnberg' }},
+                        {{ $nap['hr_number'] ?? 'HRB 40744' }}).
                         @php $directors = $nap['managing_directors'] ?? []; @endphp
                         @if ($directors !== [])
-                            Vertretungsberechtigt:
+                            Geschäftsführer:
                             {{ collect($directors)->pluck('name')->filter()->join(', ') }}.
                         @elseif (! empty($nap['managing_director']))
-                            Vertretungsberechtigt: {{ $nap['managing_director'] }}.
+                            Geschäftsführer: {{ $nap['managing_director'] }}.
                         @endif
                     </p>
                     <p>

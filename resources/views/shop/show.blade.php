@@ -81,7 +81,7 @@
                                 @endif
                                 <div class="text-caption cl-text-main">Preis in {{ shop_currency() }} inkl. {{ rtrim(rtrim(number_format(config('shop.vat_rate'), 1), '0'), '.') }} % MwSt</div>
                                 <div class="tf-product-shipping cl-text-main">
-                                    {{ shipping_summary() }}
+                                    {{ shipping_summary_for_name($product->name) }}
                                     <a href="{{ route('pages.versand') }}" class="text-decoration-underline link">Versandbedingungen</a>
                                 </div>
                                 <p class="mb-0">
@@ -154,7 +154,7 @@
                                 <div class="product-delivery">
                                     <i class="icon icon-Truck cl-text-main"></i>
                                     <p class="text-caption mb-0">
-                                        <strong>{{ shipping_summary() }}</strong>
+                                        <strong>{{ shipping_summary_for_name($product->name) }}</strong>
                                         · Versand {{ shop_money(0) }}
                                         · <a href="{{ route('pages.versand') }}">Details</a>
                                         · <a href="{{ route('pages.rueckgabe') }}">Rückgabe {{ (int) config('merchant.returns.days', 14) }} Tage</a>
@@ -180,7 +180,7 @@
                                             @if ($safeDescription !== '')
                                                 {!! $safeDescription !!}
                                             @else
-                                                <p class="text-caption">{{ $safeShort !== '' ? strip_tags($safeShort) : 'Von Safir Forest ausgewählter Holzbrennstoff.' }}</p>
+                                                <p class="text-caption">{{ $safeShort !== '' ? strip_tags($safeShort) : 'Von F & B Forst und Brennholz ausgewählter Holzbrennstoff.' }}</p>
                                             @endif
                                         </div>
                                     </div>
@@ -211,7 +211,7 @@
                                     <div id="faq-ship" class="collapse" data-bs-parent="#prdDes">
                                         <div class="accordion-content d-grid gap-14">
                                             <ul class="list text-caption">
-                                                <li><span class="br-dot"></span> {{ shipping_summary() }}.</li>
+                                                <li><span class="br-dot"></span> {{ shipping_summary_for_name($product->name) }}.</li>
                                                 <li><span class="br-dot"></span> Versandkosten {{ shop_money(0) }} – ohne Mindestbestellwert, nur Deutschland.</li>
                                                 <li><span class="br-dot"></span> {{ return_summary() }} – <a href="{{ route('pages.rueckgabe') }}">Rückgaberichtlinie</a>.</li>
                                                 <li><span class="br-dot"></span> Verkäufer: {{ company_nap()['legal_name'] }} · <a href="{{ route('pages.impressum') }}">Impressum</a>.</li>

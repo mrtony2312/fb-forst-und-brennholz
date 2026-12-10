@@ -13,14 +13,14 @@ return [
     'currency' => env('MERCHANT_CURRENCY', 'EUR'),
     'feed_label' => env('MERCHANT_FEED_LABEL', env('MERCHANT_TARGET_COUNTRY', 'DE')),
 
-    'default_brand' => env('MERCHANT_DEFAULT_BRAND', 'Safir Forest'),
+    'default_brand' => env('MERCHANT_DEFAULT_BRAND', 'F & B Forst und Brennholz'),
     'feed_id_prefix' => 'hb-',
 
     /*
      | Set true only after every sale_price / regular_price pair on the
      | storefront has been human-verified against the live product page.
      */
-    'reference_prices_verified' => (bool) env('MERCHANT_REFERENCE_PRICES_VERIFIED', true),
+    'reference_prices_verified' => (bool) env('MERCHANT_REFERENCE_PRICES_VERIFIED', false),
 
     'api' => [
         'enabled' => (bool) env('MERCHANT_API_ENABLED', false),
@@ -36,11 +36,11 @@ return [
     ],
 
     /*
-     | Seller: SAFIR FOREST TRANS SRL (DE). Market / shipping destination = DE.
+     | Seller: F & B Forst und Brennholz GmbH (DE). Market / shipping destination = DE.
      */
     'nap' => [
-        'legal_name' => 'SAFIR FOREST TRANS SRL',
-        'brand_name' => 'Safir Forest',
+        'legal_name' => 'F & B Forst und Brennholz GmbH',
+        'brand_name' => 'F & B Forst und Brennholz',
         'managing_director' => env('SHOP_MANAGING_DIRECTOR', 'Thomas Josef Freimann, Tobias Heinrich Boßle'),
         'managing_directors' => [
             [
@@ -54,7 +54,7 @@ return [
                 'share' => '50 %',
             ],
         ],
-        'legal_form' => 'Societate cu Răspundere Limitată (SRL)',
+        'legal_form' => 'Gesellschaft mit beschränkter Haftung (GmbH)',
         'vat_id' => env('SHOP_VAT_ID', ''),
         'tax_id' => env('SHOP_TAX_ID', ''),
         'hr_number' => 'HRB 40744',

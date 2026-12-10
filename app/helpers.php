@@ -70,11 +70,11 @@ if (! function_exists('payment_account')) {
     function payment_account(): array
     {
         $defaults = [
-            'beneficiary' => (string) config('shop.payment_account.beneficiary', 'SAFIR FOREST TRANS SRL'),
+            'beneficiary' => (string) config('shop.payment_account.beneficiary', 'F & B Forst und Brennholz GmbH'),
             'bank_name' => (string) config('shop.payment_account.bank_name', ''),
             'iban' => (string) config('shop.payment_account.iban', ''),
             'bic' => (string) config('shop.payment_account.bic', ''),
-            'address' => (string) config('shop.payment_account.address', 'Bahnhofstrasse 2, 5600 Lenzburg AG'),
+            'address' => (string) config('shop.payment_account.address', 'Haarziegelhütte 10a, 92366 Hohenfels, Deutschland'),
             'reference_hint' => (string) config('shop.payment_account.reference_hint', 'Bitte geben Sie Ihre Bestellnummer als Verwendungszweck an.'),
         ];
 
@@ -102,8 +102,8 @@ if (! function_exists('company_nap')) {
         $feed = config('feed.company', []);
 
         return array_merge([
-            'legal_name' => $feed['legal_name'] ?? 'SAFIR FOREST TRANS SRL',
-            'brand_name' => 'Safir Forest',
+            'legal_name' => $feed['legal_name'] ?? 'F & B Forst und Brennholz GmbH',
+            'brand_name' => 'F & B Forst und Brennholz',
             'street' => $feed['street'] ?? 'Dekan-Schnitter-Straße 4',
             'postal_code' => $feed['postal_code'] ?? '92366',
             'locality' => $feed['city'] ?? 'Hohenfels',
@@ -156,13 +156,26 @@ if (! function_exists('shipping_summary')) {
     }
 }
 
+if (! function_exists('shipping_summary_for_name')) {
+    function shipping_summary_for_name(?string $name): string
+    {
+        foreach ((array) config('feed.excluded_name_patterns', []) as $pattern) {
+            if (is_string($pattern) && $pattern !== '' && preg_match($pattern, (string) $name) === 1) {
+                return 'Lieferung in Deutschland nach Terminabsprache. Die Frist von 2 bis 5 Werktagen gilt für diesen Artikel nicht.';
+            }
+        }
+
+        return shipping_summary();
+    }
+}
+
 if (! function_exists('return_summary')) {
     function return_summary(): string
     {
         $days = (int) config('merchant.returns.days', 14);
 
         return sprintf(
-            '14-tägiges Widerrufsrecht für Verbraucher (EU/DE) – Rückgabe innert %d Tagen',
+            '14-tägiges Widerrufsrecht für Verbraucher (EU/DE) – Rückgabe innerhalb von %d Tagen nach Erhalt',
             $days
         );
     }

@@ -43,7 +43,7 @@
 
             <label for="address">Adresse</label>
             <input id="address" type="text" name="address" value="{{ old('address', $account['address']) }}" required>
-            <div class="hint">Beispiel: Bahnhofstrasse 2, 5600 Lenzburg AG</div>
+            <div class="hint">Beispiel: Haarziegelhütte 10a, 92366 Hohenfels, Deutschland</div>
             @error('address')<div class="error">{{ $message }}</div>@enderror
 
             <label for="reference_hint">Hinweis Verwendungszweck</label>

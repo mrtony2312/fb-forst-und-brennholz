@@ -33,7 +33,7 @@ class CheckoutPaymentVatTest extends TestCase
     {
         $this->get('/impressum')
             ->assertOk()
-            ->assertSee('SAFIR FOREST TRANS SRL', false)
+            ->assertSee('F & B Forst und Brennholz GmbH', false)
             ->assertSee('HRB 40744', false)
             ->assertSee('Dekan-Schnitter-Straße 4', false)
             ->assertSee('Hohenfels', false)
@@ -50,7 +50,14 @@ class CheckoutPaymentVatTest extends TestCase
         $this->get('/rueckgabe')
             ->assertOk()
             ->assertSee('14', false)
-            ->assertSee('Widerrufsrecht', false);
+            ->assertSee('Widerrufsrecht', false)
+            ->assertSee('Haarziegelhütte 10a', false)
+            ->assertSee('Rücksendeadresse', false);
+
+        $this->get('/ueber-uns')
+            ->assertOk()
+            ->assertSee('Fachhändler', false)
+            ->assertDontSee('direkt vom Anbieter', false);
 
         $this->get('/kontakt')
             ->assertOk()
